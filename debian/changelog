@@ -1,3 +1,17 @@
+osmo-uecups (0.4.0) unstable; urgency=medium
+
+  * Use osmo_sockaddr everywhere
+  * Use libosmocore netns API
+  * Use libosmocore netdev API
+  * cups_client: Log error decoding EUA
+  * cups_client: SPlit Tx of json str into its own function
+  * Implement logic to perform IPv6 SLAAC in GTPU tunnel
+  * cups_client: Add commands to perform IPv6 SLAAC and obtain GTP tunnel IPv6 global info
+  * Support configuring IPv4v6 tunnels
+  * gtp_tunnel: Log Tx of ICMPv6 Router Solicitation
+
+ -- Pau Espin Pedrol <pespin@sysmocom.de>  Thu, 20 Aug 2026 14:04:17 +0200
+
 osmo-uecups (0.3.0) unstable; urgency=medium
 
   [ Pau Espin Pedrol ]
