@@ -805,6 +805,7 @@ static void cups_client_free(struct cups_client *cc)
 	if (cc->srv) {
 		osmo_stream_srv_set_data(cc->srv, NULL);
 		osmo_stream_srv_destroy(cc->srv);
+		cc->srv = NULL;
 	}
 	talloc_free(cc);
 }
